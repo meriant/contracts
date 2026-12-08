@@ -6,17 +6,18 @@ transaction, enforcing the caller's amount limits and deadline. [Meriant app](ht
 
 ## Mainnet deployments
 
-All five networks use the same **SwapRouter** address, `0x00000006bb6441800E93377b5a2Df8D1a4CBC040`, and the same
+All six networks use the same **SwapRouter** address, `0x00000006bb6441800E93377b5a2Df8D1a4CBC040`, and the same
 **CREATE3 factory** address, `0xCaca7088ba73E5dF2830388E6E370884A097852a`. Each deployment record includes the chain's
 executor addresses and the transaction hash for each deployment.
 
-| Network  | Chain ID | SwapRouter                                                                                                   | Deployment record                          |
-| -------- | -------: | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------ |
-| Ethereum |        1 | [Etherscan](https://etherscan.io/address/0x00000006bb6441800E93377b5a2Df8D1a4CBC040)                         | [ethereum.json](deployments/ethereum.json) |
-| Flare    |       14 | [Flare Explorer](https://flare-explorer.flare.network/address/0x00000006bb6441800E93377b5a2Df8D1a4CBC040)    | [flare.json](deployments/flare.json)       |
-| Filecoin |      314 | [Filecoin Blockscout](https://filecoin.blockscout.com/address/0x00000006bb6441800E93377b5a2Df8D1a4CBC040)    | [filecoin.json](deployments/filecoin.json) |
-| Metis    |     1088 | [Andromeda Explorer](https://andromeda-explorer.metis.io/address/0x00000006bb6441800E93377b5a2Df8D1a4CBC040) | [metis.json](deployments/metis.json)       |
-| Ink      |    57073 | [Ink Explorer](https://explorer.inkonchain.com/address/0x00000006bb6441800E93377b5a2Df8D1a4CBC040)           | [ink.json](deployments/ink.json)           |
+| Network   | Chain ID | SwapRouter                                                                                                   | Deployment record                            |
+| --------- | -------: | ------------------------------------------------------------------------------------------------------------ | -------------------------------------------- |
+| Ethereum  |        1 | [Etherscan](https://etherscan.io/address/0x00000006bb6441800E93377b5a2Df8D1a4CBC040)                         | [ethereum.json](deployments/ethereum.json)   |
+| Flare     |       14 | [Flare Explorer](https://flare-explorer.flare.network/address/0x00000006bb6441800E93377b5a2Df8D1a4CBC040)    | [flare.json](deployments/flare.json)         |
+| Filecoin  |      314 | [Filecoin Blockscout](https://filecoin.blockscout.com/address/0x00000006bb6441800E93377b5a2Df8D1a4CBC040)    | [filecoin.json](deployments/filecoin.json)   |
+| Metis     |     1088 | [Andromeda Explorer](https://andromeda-explorer.metis.io/address/0x00000006bb6441800E93377b5a2Df8D1a4CBC040) | [metis.json](deployments/metis.json)         |
+| Ink       |    57073 | [Ink Explorer](https://explorer.inkonchain.com/address/0x00000006bb6441800E93377b5a2Df8D1a4CBC040)           | [ink.json](deployments/ink.json)             |
+| Rootstock |       30 | [Rootstock Blockscout](https://rootstock.blockscout.com/address/0x00000006bb6441800E93377b5a2Df8D1a4CBC040)  | [rootstock.json](deployments/rootstock.json) |
 
 ## Integrating with the router
 

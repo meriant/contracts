@@ -1,0 +1,24 @@
+{
+  "contracts": {
+    "create3Factory": {
+      "address": "0xCaca7088ba73E5dF2830388E6E370884A097852a",
+      "transactionHash": "0x0bc0eadbcc59dc8778e5d95fc3012e33c4ea533dce2b641c98b04f469906fcbf"
+    },
+    "swapRouter": {
+      "address": "0x00000006bb6441800E93377b5a2Df8D1a4CBC040",
+      "transactionHash": "0x8d3ce6e66ac4f7481f53889cb6f9694ee9b24290a4c5b6a74a3a7e3a32d8dc26"
+    },
+    "uniswapV3Executor": {
+      "address": "0xAE09BeaD07d945584C5Beb575b01D93112851B16",
+      "transactionHash": "0x8b573bb335c33076292d004c721c7d52279b0b6c33ed9339b51faa413e402ae0"
+    },
+    "sushiSwapV2Executor": {
+      "address": "0x817A5B242549312e15E2EcdD6Bb8595A0Cb97a74",
+      "transactionHash": "0x41304926f5bbfbe4d395cc4bfe656d092821f1c28ea9134acff16897d83bcfb9"
+    },
+    "sushiSwapV3Executor": {
+      "address": "0x7E93d04374Cd782869D164ee1db3B2240043D734",
+      "transactionHash": "0xb14006d71a7d21aff5e3c10f682060fdbf98951fedded83c44f694e7b6fc2cfd"
+    }
+  }
+}
